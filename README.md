@@ -61,3 +61,12 @@ We create structured learning guides, adaptable prompt workflows, and accessible
 1. Clone or fork this repository:
    ```bash
    git clone [https://github.com/agustinbuendia4-bit/comunidad-aprendizade.git](https://github.com/agustinbuendia4-bit/comunidad-aprendizade.git)[agustinbuendia4-bit]/[comunidad-aprendizade].git
+   ---
+
+### 🔗 Resources & Project Links / Recursos y Enlaces del Proyecto
+
+* **[Contributing Guidelines / Cómo contribuir](CONTRIBUTING.md)** — Rules, formatting conventions, and steps to submit a new guide or translation.
+* **[Changelog / Registro de cambios](CHANGELOG.md)** — History of updates, new guides, and milestones.
+* **[Suggest a New Guide / Sugerir una nueva guía](../../issues/new/choose)** — Open an Issue to propose a topic for your community.
+* **[MIT License / Licencia MIT](LICENSE)** — Free to use, adapt, and share with attribution.
+
