@@ -5,7 +5,21 @@
 
 ---
 
-[🇪🇸 Leer en Español](#-descripción-del-proyecto) | [🇺🇸 English Overview](#-about-the-project)
+[🇪🇸 Leer en Español](#-descripción-del-proyecto) | 
+### 📚 Índice de Guías
+Explora nuestras plantillas bilingües listas para usar:
+
+1. **[Guía 01: Cómo estructurar una sesión de aprendizaje con Claude](guides/01-introduccion.md)** — Convierte cualquier tema complejo en una sesión de estudio paso a paso.
+2. **[Guía 02: Cómo practicar idiomas y gramática con Claude](guides/02-practica-idiomas.md)** — Practica vocabulario, tiempos verbales y traducciones naturales con retroalimentación clara.
+3. **[Guía 03: Cómo resumir y entender documentación técnica o PDFs](guides/03-resumir-documentacion-pdfs.md)** — Extrae especificaciones, pasos y advertencias clave de manuales extensos sin inventar datos.
+
+[🇺🇸 English Overview](#-about-the-project)
+### 📚 Guides Index
+Browse our ready-to-use bilingual templates:
+
+1. **[Guide 01: Structuring a Learning Session with Claude](guides/01-introduccion.md)** — Turn any complex topic into a clear, step-by-step study plan.
+2. **[Guide 02: Practicing Languages and Grammar with Claude](guides/02-practica-idiomas.md)** — Practice vocabulary, grammar tenses, and natural translations safely.
+3. **[Guide 03: Summarizing Technical Documentation and PDFs](guides/03-resumir-documentacion-pdfs.md)** — Extract specs, procedures, and warnings from dense manuals without losing accuracy.
 
 ---
 
