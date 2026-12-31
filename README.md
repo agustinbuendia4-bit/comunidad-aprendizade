@@ -1,4 +1,7 @@
 # comunidad-aprendizade
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+![Language: Bilingual EN/ES](https://img.shields.io/badge/Language-EN%20%7C%20ES-green.svg)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
 > **Bridging communication and learning gaps for self-taught and Spanish-speaking communities using Claude.**  
 > *Cerrando brechas de comunicación y aprendizaje para comunidades autodidactas e hispanohablantes usando Claude.*
