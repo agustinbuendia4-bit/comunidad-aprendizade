@@ -9,20 +9,35 @@
 ---
 
 [🇪🇸 Leer en Español](#-descripción-del-proyecto) | 
-### 📚 Índice de Guías
-Explora nuestras plantillas bilingües listas para usar:
+### 📚 Índice del Repositorio
 
+#### Guías (`/guides`)
 1. **[Guía 01: Cómo estructurar una sesión de aprendizaje con Claude](guides/01-introduccion.md)** — Convierte cualquier tema complejo en una sesión de estudio paso a paso.
 2. **[Guía 02: Cómo practicar idiomas y gramática con Claude](guides/02-practica-idiomas.md)** — Practica vocabulario, tiempos verbales y traducciones naturales con retroalimentación clara.
 3. **[Guía 03: Cómo resumir y entender documentación técnica o PDFs](guides/03-resumir-documentacion-pdfs.md)** — Extrae especificaciones, pasos y advertencias clave de manuales extensos sin inventar datos.
 
-[🇺🇸 English Overview](#-about-the-project)
-### 📚 Guides Index
-Browse our ready-to-use bilingual templates:
+#### Ejemplos prácticos (`/examples`)
+* **[Ejemplo 01: Hábitos en pasado simple en inglés](examples/01-practica-pasado-simple.md)** — La Guía 02 aplicada a una sesión real de práctica de idiomas con correcciones.
+* **[Ejemplo 02: Resumen de hoja de datos (BME280)](examples/02-resumen-datasheet-bme280.md)** — La Guía 03 aplicada para extraer límites de operación y conexiones sin inventar datos.
 
+#### Plantillas rápidas (`/prompts`)
+* **[Plantillas rápidas de un solo párrafo](prompts/01-quick-prompts.md)** — Prompts cortos de copiar y pegar para explicaciones, traducción, diagnóstico y exámenes rápidos.
+
+
+[🇺🇸 English Overview](#-about-the-project)
+### 📚 Repository Index
+
+#### Guides (`/guides`)
 1. **[Guide 01: Structuring a Learning Session with Claude](guides/01-introduccion.md)** — Turn any complex topic into a clear, step-by-step study plan.
 2. **[Guide 02: Practicing Languages and Grammar with Claude](guides/02-practica-idiomas.md)** — Practice vocabulary, grammar tenses, and natural translations safely.
 3. **[Guide 03: Summarizing Technical Documentation and PDFs](guides/03-resumir-documentacion-pdfs.md)** — Extract specs, procedures, and warnings from dense manuals without losing accuracy.
+
+#### Real-World Examples (`/examples`)
+* **[Example 01: Simple Past Habits in English](examples/01-practica-pasado-simple.md)** — Guide 02 applied to language practice with model sentences and corrections.
+* **[Example 02: Summarizing a Sensor Datasheet (BME280)](examples/02-resumen-datasheet-bme280.md)** — Guide 03 applied to extracting operating limits and wiring rules safely.
+
+#### Quick Prompts (`/prompts`)
+* **[Quick One-Paragraph Prompts](prompts/01-quick-prompts.md)** — Ready-to-use copy-paste prompts for everyday explanations, translation, troubleshooting, and quizzes.
 
 ---
 
